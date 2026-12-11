@@ -1,0 +1,113 @@
+"""
+research-core: Lightweight, CPU-first shared infrastructure for reproducible AI research.
+"""
+
+from __future__ import annotations
+
+from .metrics import (
+    benjamini_hochberg,
+    bootstrap_ci,
+    cliffs_delta,
+    cohens_d,
+    compute_auroc,
+    compute_calibration_metrics,
+    compute_classification_metrics,
+    compute_cohens_kappa,
+    compute_confusion_matrix,
+    compute_ranking_metrics,
+    holm_bonferroni,
+    mcnemar_exact,
+    mean_reciprocal_rank,
+    ndcg_at_k,
+    paired_bootstrap_diff,
+    precision_at_k,
+    recall_at_k,
+    summarize_values,
+)
+from .protocols import (
+    DatasetExample,
+    DatasetProvider,
+    Evaluator,
+    ExperimentRunner,
+    ModelAdapter,
+    ModelOutput,
+    ResultStore,
+)
+from .repro import (
+    DeterministicExperimentRunner,
+    SeedReport,
+    canonical_json,
+    capture_environment_metadata,
+    config_sha256,
+    set_global_seeds,
+    sha256_file,
+)
+from .results import ExampleResult, ExperimentResult, FailureCategory, MetricSummary
+from .specs import (
+    SCHEMA_VERSION,
+    SUPPORTED_SCHEMA_VERSIONS,
+    DatasetProvenance,
+    DecodingConfig,
+    EnvironmentMetadata,
+    ExperimentSpec,
+    MetricDefinition,
+    ModelSpec,
+    PromptConfig,
+    RunStatus,
+    validate_experiment_spec,
+)
+from .storage import LocalResultStore
+
+__version__ = "0.1.0"
+
+__all__ = [
+    "SCHEMA_VERSION",
+    "SUPPORTED_SCHEMA_VERSIONS",
+    "DatasetExample",
+    "DatasetProvenance",
+    "DatasetProvider",
+    "DecodingConfig",
+    "DeterministicExperimentRunner",
+    "EnvironmentMetadata",
+    "Evaluator",
+    "ExampleResult",
+    "ExperimentResult",
+    "ExperimentRunner",
+    "ExperimentSpec",
+    "FailureCategory",
+    "LocalResultStore",
+    "MetricDefinition",
+    "MetricSummary",
+    "ModelAdapter",
+    "ModelOutput",
+    "ModelSpec",
+    "PromptConfig",
+    "ResultStore",
+    "RunStatus",
+    "SeedReport",
+    "__version__",
+    "benjamini_hochberg",
+    "bootstrap_ci",
+    "canonical_json",
+    "capture_environment_metadata",
+    "cliffs_delta",
+    "cohens_d",
+    "compute_auroc",
+    "compute_calibration_metrics",
+    "compute_classification_metrics",
+    "compute_cohens_kappa",
+    "compute_confusion_matrix",
+    "compute_ranking_metrics",
+    "config_sha256",
+    "holm_bonferroni",
+    "mcnemar_exact",
+    "mean_reciprocal_rank",
+    "ndcg_at_k",
+    "paired_bootstrap_diff",
+    "precision_at_k",
+    "recall_at_k",
+    "set_global_seeds",
+    "sha256_file",
+    "summarize_values",
+    "validate_experiment_spec",
+]
